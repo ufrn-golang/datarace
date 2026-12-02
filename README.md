@@ -75,7 +75,8 @@ Goroutine 7 (running) created at:
 ...
 ==================
 counter = 199082 (expected 200000)
-execution time = 2.63
+execution time = 2.635042ms
+Found 2 data race(s)
 ```
 
 The exact report, counter value, and timing depend on the Go version, platform, and execution. A clean run does not prove that a program is race-free: the detector can only report races exercised during that run.
