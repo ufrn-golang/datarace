@@ -19,11 +19,11 @@ golang-datarace/
 
 ## 🚀 Getting started
 
-### ✅ Prerequisites
+### Prerequisites
 
 Install Go 1.18 or later by following the instructions on the official [downloads page](https://go.dev/dl/). The program uses only the Go standard library.
 
-### ▶️ Running
+### Running
 
 From the repository root, run:
 
@@ -40,7 +40,7 @@ counter = 101172 (expected 200000)
 execution time = 465.542µs
 ```
 
-## Detecting Data Races
+## 🔍 Detecting Data Races
 
 Go includes a runtime data race detector. Build or run the program with the `-race` flag to instrument it:
 
