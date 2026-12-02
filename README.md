@@ -5,9 +5,9 @@
 
 ## 📃 Description
 
-This repository contains a small Go program that demonstrates a data race. It starts two goroutines, both of which increment the shared global variable `counter` 100,000 times without synchronization.
+This repository contains a small [Go](https://go.dev) program that demonstrates a data race. It starts two goroutines that both increment the shared global variable `counter` 100,000 times without synchronization.
 
-If every increment happened without interference, the final value would be `200000`. Since the increments are unsynchronized, they can overlap and updates can be lost. The result can vary between runs and is not guaranteed to be `200000`.
+If every increment happened without interference, the final value would be `200000`. Since the increments are unsynchronized, they can overlap, and updates can be lost. The result can vary between runs and is not guaranteed to be `200000`.
 
 ## 📂 Repository Structure
 
